@@ -1,4 +1,4 @@
-# crossplane-helm-provider
+# crossplane-helm-provider-stack
 
 Installs provider-helm plus its injected-identity ProviderConfig and RBAC binding in the target Crossplane cluster.
 
@@ -12,7 +12,7 @@ resources, and ProviderConfig can be reconciled independently.
 
 ### Stage 1: Getting Started
 
-Apply the minimal example in `examples/crossplanehelmproviders/minimal.yaml` after
+Apply the minimal example in `examples/helmproviderstacks/minimal.yaml` after
 the target cluster already has Crossplane core installed.
 
 ### Stage 2: Growing

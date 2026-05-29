@@ -1,15 +1,15 @@
 apiVersion: apiextensions.crossplane.io/v1
 kind: Composition
 metadata:
-  name: crossplanehelmproviders.hops.ops.com.ai
+  name: helmproviderstacks.crossplane.ops.com.ai
 spec:
   compositeTypeRef:
-    apiVersion: hops.ops.com.ai/v1alpha1
-    kind: CrossplaneHelmProvider
+    apiVersion: crossplane.ops.com.ai/v1alpha1
+    kind: HelmProviderStack
   mode: Pipeline
   pipeline:
   - functionRef:
-      name: hops-ops-crossplane-helm-providerrender
+      name: hops-ops-crossplane-helm-provider-stackrender
     step: render
   - functionRef:
       name: crossplane-contrib-function-auto-ready

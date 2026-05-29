@@ -1,7 +1,7 @@
 apiVersion: meta.dev.upbound.io/v2alpha1
 kind: Project
 metadata:
-  name: crossplane-helm-provider
+  name: crossplane-helm-provider-stack
 spec:
   dependsOn:
   - apiVersion: pkg.crossplane.io/v1
@@ -21,7 +21,7 @@ spec:
   license: Apache-2.0
   maintainer: Patrick Lee Scott <pat@patscott.io>
   readme: |
-    # crossplane-helm-provider
+    # crossplane-helm-provider-stack
     Installs provider-helm plus its injected-identity ProviderConfig and RBAC binding in the target Crossplane cluster.
-  repository: ghcr.io/hops-ops/crossplane-helm-provider
-  source: github.com/hops-ops/crossplane-helm-provider
+  repository: ghcr.io/hops-ops/crossplane-helm-provider-stack
+  source: github.com/hops-ops/crossplane-helm-provider-stack

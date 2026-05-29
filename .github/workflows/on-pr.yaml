@@ -30,9 +30,9 @@ jobs:
     with:
       examples: |
         [
-          { "example": "examples/crossplanehelmproviders/minimal.yaml" }
+          { "example": "examples/helmproviderstacks/minimal.yaml" }
         ]
-      api_path: apis/crossplanehelmproviders
+      api_path: apis/helmproviderstacks
       error_on_missing_schemas: true
 
   test:

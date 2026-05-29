@@ -1,7 +1,7 @@
 import models.io.upbound.dev.meta.v1alpha1 as metav1alpha1
 
-_composition = "apis/crossplanehelmproviders/composition.yaml"
-_xrd = "apis/crossplanehelmproviders/definition.yaml"
+_composition = "apis/helmproviderstacks/composition.yaml"
+_xrd = "apis/helmproviderstacks/definition.yaml"
 
 _items = [
     metav1alpha1.CompositionTest {
@@ -12,8 +12,8 @@ _items = [
             timeoutSeconds = 60
             validate = False
             xr = {
-                apiVersion = "hops.ops.com.ai/v1alpha1"
-                kind = "CrossplaneHelmProvider"
+                apiVersion = "crossplane.ops.com.ai/v1alpha1"
+                kind = "HelmProviderStack"
                 metadata.name = "helm"
                 spec = {
                     clusterName = "my-cluster"
@@ -56,8 +56,8 @@ _items = [
             timeoutSeconds = 60
             validate = False
             xr = {
-                apiVersion = "hops.ops.com.ai/v1alpha1"
-                kind = "CrossplaneHelmProvider"
+                apiVersion = "crossplane.ops.com.ai/v1alpha1"
+                kind = "HelmProviderStack"
                 metadata.name = "helm"
                 spec = {
                     clusterName = "my-cluster"
@@ -86,8 +86,8 @@ _items = [
             timeoutSeconds = 60
             validate = False
             xr = {
-                apiVersion = "hops.ops.com.ai/v1alpha1"
-                kind = "CrossplaneHelmProvider"
+                apiVersion = "crossplane.ops.com.ai/v1alpha1"
+                kind = "HelmProviderStack"
                 metadata.name = "helm"
                 spec = {
                     clusterName = "my-cluster"
