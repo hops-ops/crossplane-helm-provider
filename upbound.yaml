@@ -1,0 +1,27 @@
+apiVersion: meta.dev.upbound.io/v2alpha1
+kind: Project
+metadata:
+  name: crossplane-helm-provider
+spec:
+  dependsOn:
+  - apiVersion: pkg.crossplane.io/v1
+    kind: Function
+    package: xpkg.crossplane.io/crossplane-contrib/function-auto-ready
+    version: '>=v0.6.4'
+  - apiVersion: pkg.crossplane.io/v1
+    kind: Provider
+    package: xpkg.crossplane.io/crossplane-contrib/provider-kubernetes
+    version: '>=v1'
+  - apiVersion: pkg.crossplane.io/v1
+    kind: Provider
+    package: xpkg.crossplane.io/crossplane-contrib/provider-helm
+    version: '>=v1'
+  description: Installs provider-helm plus its injected-identity ProviderConfig and
+    RBAC binding in the target Crossplane cluster.
+  license: Apache-2.0
+  maintainer: Patrick Lee Scott <pat@patscott.io>
+  readme: |
+    # crossplane-helm-provider
+    Installs provider-helm plus its injected-identity ProviderConfig and RBAC binding in the target Crossplane cluster.
+  repository: ghcr.io/hops-ops/crossplane-helm-provider
+  source: github.com/hops-ops/crossplane-helm-provider
